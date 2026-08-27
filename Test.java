@@ -4,9 +4,9 @@ public class Test {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         int n = scanner.nextInt();
-        System.out.printf("%-10s%-10s%n", "i", "m(i)");
+        System.out.printf("%-10s%s%n", "i", "m(i)");
         for (int i = 1; i <= n; i++) {
-            System.out.printf("%-10d%-10.4f%n", i, m(i));
+            System.out.printf("%-10d%.4f%n", i, m(i));
         }
     }
 
